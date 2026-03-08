@@ -1,0 +1,32 @@
+
+RESPONSIBLE AI DATASET AUDIT REPORT
+===================================
+
+Dataset Overview
+----------------
+Total Rows: 32561
+Total Columns: 16
+
+Sensitive Attributes Checked
+----------------------------
+Gender (sex)
+Race (race)
+Age (age)
+
+Bias Analysis
+-------------
+Gender Bias Difference: 19.63 %
+Race Bias Difference: 17.34 %
+Age Bias Difference: 36.04 %
+
+Ethical Risk Score
+------------------
+Score: 75.66 / 100
+Risk Level: MODERATE RISK (Some bias detected)
+
+Recommendations
+---------------
+• Review dataset sampling strategy
+• Balance underrepresented groups
+• Remove biased features if necessary
+• Apply fairness-aware ML techniques
